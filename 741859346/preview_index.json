@@ -1,122 +1,8 @@
 {
   "qq_number": "2628265706",
   "group_number": "741859346",
-  "updated_at": "2026-04-22T16:19:30.368560",
+  "updated_at": "2026-04-23T15:52:38.640450",
   "skins": [
-    {
-      "name": "果果の档案追影",
-      "file": "档案追影去漂浮.bds",
-      "thumb": "档案追影去漂浮.bds_py_26_light_thumb.png",
-      "full": "档案追影去漂浮.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の虚拟按钮",
-      "file": "虚拟按钮.bds",
-      "thumb": "虚拟按钮.bds_py_26_light_thumb.png",
-      "full": "虚拟按钮.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の涩苹果",
-      "file": "涩苹果.bds",
-      "thumb": "涩苹果.bds_py_26_light_thumb.png",
-      "full": "涩苹果.bds_py_26_light.png"
-    },
-    {
-      "name": "电子便签",
-      "file": "电子便签薄巧色.bds",
-      "thumb": "电子便签薄巧色.bds_py_26_default_thumb.png",
-      "full": "电子便签薄巧色.bds_py_26_default.png"
-    },
-    {
-      "name": "果果の开一扇天窗",
-      "file": "开一扇天窗.bds",
-      "thumb": "开一扇天窗.bds_py_26_light_thumb.png",
-      "full": "开一扇天窗.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の开一扇天窗",
-      "file": "开一扇天窗无漂浮.bds",
-      "thumb": "开一扇天窗无漂浮.bds_py_26_light_thumb.png",
-      "full": "开一扇天窗无漂浮.bds_py_26_light.png"
-    },
-    {
-      "name": "星之卡比",
-      "file": "星之卡比盲打.bds",
-      "thumb": "星之卡比盲打.bds_py_26_light_thumb.png",
-      "full": "星之卡比盲打.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の档案追影",
-      "file": "档案追影.bds",
-      "thumb": "档案追影.bds_py_26_light_thumb.png",
-      "full": "档案追影.bds_py_26_light.png"
-    },
-    {
-      "name": "星之卡比",
-      "file": "星之卡比.bds",
-      "thumb": "星之卡比.bds_py_26_light_thumb.png",
-      "full": "星之卡比.bds_py_26_light.png"
-    },
-    {
-      "name": "电子便签",
-      "file": "电子便签.bds",
-      "thumb": "电子便签.bds_py_26_light_thumb.png",
-      "full": "电子便签.bds_py_26_light.png"
-    },
-    {
-      "name": "果果のFlower Fairy",
-      "file": "FlowerFairy.bds",
-      "thumb": "FlowerFairy.bds_py_26_light_thumb.png",
-      "full": "FlowerFairy.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の惊喜反转",
-      "file": "果果の惊喜反转.bds",
-      "thumb": "果果の惊喜反转.bds_py_26_light_thumb.png",
-      "full": "果果の惊喜反转.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の萌物碰碰碰",
-      "file": "萌物碰碰碰.bds",
-      "thumb": "萌物碰碰碰.bds_py_26_light_thumb.png",
-      "full": "萌物碰碰碰.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の萌物碰碰碰",
-      "file": "萌物碰碰碰上浮.bds",
-      "thumb": "萌物碰碰碰上浮.bds_py_26_light_thumb.png",
-      "full": "萌物碰碰碰上浮.bds_py_26_light.png"
-    },
-    {
-      "name": "美味喵",
-      "file": "美味喵改小.bds",
-      "thumb": "美味喵改小.bds_py_26_light_thumb.png",
-      "full": "美味喵改小.bds_py_26_light.png"
-    },
-    {
-      "name": "四叶草的告白",
-      "file": "四叶草的告白.bds",
-      "thumb": "四叶草的告白.bds_py_26_light_thumb.png",
-      "full": "四叶草的告白.bds_py_26_light.png"
-    },
-    {
-      "name": "小狗爪印",
-      "file": "小狗爪印.bds",
-      "thumb": "小狗爪印.bds_py_26_light_thumb.png",
-      "full": "小狗爪印.bds_py_26_light.png"
-    },
-    {
-      "name": "美味喵",
-      "file": "美味喵.bds",
-      "thumb": "美味喵.bds_py_26_light_thumb.png",
-      "full": "美味喵.bds_py_26_light.png"
-    },
-    {
-      "name": "果果の蝶语",
-      "file": "蝶语.bds",
-      "thumb": "蝶语.bds_py_26_light_thumb.png",
-      "full": "蝶语.bds_py_26_light.png"
-    },
     {
       "name": "果果の开一扇天窗",
       "file": "开一扇天窗.bdi",
@@ -344,6 +230,120 @@
       "file": "开一扇天窗融合底无漂浮.bdi",
       "thumb": "开一扇天窗融合底无漂浮.bdi_py_26_light_thumb.png",
       "full": "开一扇天窗融合底无漂浮.bdi_py_26_light.png"
+    },
+    {
+      "name": "果果の档案追影",
+      "file": "档案追影去漂浮.bds",
+      "thumb": "档案追影去漂浮.bds_py_26_light_thumb.png",
+      "full": "档案追影去漂浮.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の虚拟按钮",
+      "file": "虚拟按钮.bds",
+      "thumb": "虚拟按钮.bds_py_26_light_thumb.png",
+      "full": "虚拟按钮.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の涩苹果",
+      "file": "涩苹果.bds",
+      "thumb": "涩苹果.bds_py_26_light_thumb.png",
+      "full": "涩苹果.bds_py_26_light.png"
+    },
+    {
+      "name": "电子便签",
+      "file": "电子便签薄巧色.bds",
+      "thumb": "电子便签薄巧色.bds_py_26_default_thumb.png",
+      "full": "电子便签薄巧色.bds_py_26_default.png"
+    },
+    {
+      "name": "果果の开一扇天窗",
+      "file": "开一扇天窗.bds",
+      "thumb": "开一扇天窗.bds_py_26_light_thumb.png",
+      "full": "开一扇天窗.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の开一扇天窗",
+      "file": "开一扇天窗无漂浮.bds",
+      "thumb": "开一扇天窗无漂浮.bds_py_26_light_thumb.png",
+      "full": "开一扇天窗无漂浮.bds_py_26_light.png"
+    },
+    {
+      "name": "星之卡比",
+      "file": "星之卡比盲打.bds",
+      "thumb": "星之卡比盲打.bds_py_26_light_thumb.png",
+      "full": "星之卡比盲打.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の档案追影",
+      "file": "档案追影.bds",
+      "thumb": "档案追影.bds_py_26_light_thumb.png",
+      "full": "档案追影.bds_py_26_light.png"
+    },
+    {
+      "name": "星之卡比",
+      "file": "星之卡比.bds",
+      "thumb": "星之卡比.bds_py_26_light_thumb.png",
+      "full": "星之卡比.bds_py_26_light.png"
+    },
+    {
+      "name": "电子便签",
+      "file": "电子便签.bds",
+      "thumb": "电子便签.bds_py_26_light_thumb.png",
+      "full": "电子便签.bds_py_26_light.png"
+    },
+    {
+      "name": "果果のFlower Fairy",
+      "file": "FlowerFairy.bds",
+      "thumb": "FlowerFairy.bds_py_26_light_thumb.png",
+      "full": "FlowerFairy.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の惊喜反转",
+      "file": "果果の惊喜反转.bds",
+      "thumb": "果果の惊喜反转.bds_py_26_light_thumb.png",
+      "full": "果果の惊喜反转.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の萌物碰碰碰",
+      "file": "萌物碰碰碰.bds",
+      "thumb": "萌物碰碰碰.bds_py_26_light_thumb.png",
+      "full": "萌物碰碰碰.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の萌物碰碰碰",
+      "file": "萌物碰碰碰上浮.bds",
+      "thumb": "萌物碰碰碰上浮.bds_py_26_light_thumb.png",
+      "full": "萌物碰碰碰上浮.bds_py_26_light.png"
+    },
+    {
+      "name": "美味喵",
+      "file": "美味喵改小.bds",
+      "thumb": "美味喵改小.bds_py_26_light_thumb.png",
+      "full": "美味喵改小.bds_py_26_light.png"
+    },
+    {
+      "name": "四叶草的告白",
+      "file": "四叶草的告白.bds",
+      "thumb": "四叶草的告白.bds_py_26_light_thumb.png",
+      "full": "四叶草的告白.bds_py_26_light.png"
+    },
+    {
+      "name": "小狗爪印",
+      "file": "小狗爪印.bds",
+      "thumb": "小狗爪印.bds_py_26_light_thumb.png",
+      "full": "小狗爪印.bds_py_26_light.png"
+    },
+    {
+      "name": "美味喵",
+      "file": "美味喵.bds",
+      "thumb": "美味喵.bds_py_26_light_thumb.png",
+      "full": "美味喵.bds_py_26_light.png"
+    },
+    {
+      "name": "果果の蝶语",
+      "file": "蝶语.bds",
+      "thumb": "蝶语.bds_py_26_light_thumb.png",
+      "full": "蝶语.bds_py_26_light.png"
     }
   ]
 }
